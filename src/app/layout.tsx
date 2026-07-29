@@ -26,7 +26,7 @@ export default function RootLayout({ children }: Readonly<{
       <body className={merriweather.className}>
         <HeroUIProvider className="Main">
           <NavBar/>
-            <main className="grow bg-[#031825]">
+            <main className="grow bg-(--color-primario)">
               {children}
             </main>               
         </HeroUIProvider>                   

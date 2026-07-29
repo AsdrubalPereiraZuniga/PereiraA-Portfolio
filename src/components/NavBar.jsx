@@ -27,7 +27,7 @@ export default function NavBar(){
     ];
 
     return(
-        <header className="flex items-center justify-end p-4 gap-6 bg-[#031825]">        
+        <header className="flex items-center justify-end p-4 gap-6 bg-(--color-primario)">        
             <nav className="hidden md:flex gap-4 items-center text-lg">
                 {links.map((item) => {
                     const isActive = pathname === item.href;
@@ -35,7 +35,8 @@ export default function NavBar(){
                         <Link 
                             key={item.href}
                             href={item.href}
-                            className={`font-bold transition-colors duration-300 ${isActive ? 'text-[#C66A10]': 'text-white'} hover:text-[#5A9DC7]`}
+                            className={`font-bold transition-colors duration-300 ${isActive ? 'text-(--color-secundario)': 'text-white'} hover:text-(--color-cuaternario
+                            )`}
                         >
                             {item.label}
                         </Link>
@@ -43,7 +44,8 @@ export default function NavBar(){
                 })}
             </nav>    
             <Button                      
-                className="font-bold w-30 h-8 bg-[#C66A10] text-white rounded-sm hover:bg-[#5A9DC7]"                                
+                className="font-bold w-30 h-8 bg-(--color-secundario) text-white rounded-sm hover:bg-(--color-cuaternario
+                )"                                
                 endContent={<i className="bi bi-box-arrow-in-right ml-1" />}
                 >
                 Ingresar
@@ -58,7 +60,7 @@ export default function NavBar(){
             </div>
 
             {isMenuOpen && (
-                <div className="fixed top-0 left-0 h-screen bg-[#031825] z-50 p-4 overflow-y-auto">
+                <div className="fixed top-0 left-0 h-screen bg-(--color-primario) z-50 p-4 overflow-y-auto">
                     <div className="flex justify-between items-center">
                         <Button isIconOnly className="text-white focus:outline-none" onPress={toggleMenu}>
                             <i className="bi bi-x-square text-2xl"></i>
@@ -71,7 +73,8 @@ export default function NavBar(){
                                 <Link 
                                     key={item.href}
                                     href={item.href}                                    
-                                    className={`font-merriweather ${isActive ? 'text-[#C66A10]': 'text-white'} hover:text-[#5A9DC7]`}
+                                    className={`font-merriweather ${isActive ? 'text-(--color-secundario)': 'text-white'} hover:text-(--color-cuaternario
+                                    )`}
                                     onClick={toggleMenu}
                                 >
                                     {item.label}

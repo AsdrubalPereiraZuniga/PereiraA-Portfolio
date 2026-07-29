@@ -1,9 +1,9 @@
-import About from "../features/profile/presentation/components/about";
+import Initial from "../features/initial/pages/components/initial";
 
 export default function Home() {
   return (
     <>
-    <About/>
+    <Initial/>
     </>
   );
 }

@@ -32,3 +32,11 @@ body {
 .font-merriweather {
   font-family: var(--font-merriweather);
 }
+
+:root{
+  --color-principal: #031825;
+  --color-secundario: #C66A10;
+  --color-terciario: #0D4265;
+  --color-cuaternario: #5A9DC7;
+  --color-quinario: #165987;
+}
