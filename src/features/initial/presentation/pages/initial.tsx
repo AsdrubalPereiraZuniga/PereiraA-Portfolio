@@ -1,9 +1,9 @@
 'use client';
 import { Divider } from "@heroui/react";
-import TechChip from "../../../profile/presentation/components/tecnologies";
+import TechChip from "../../../profile/presentation/components/techChip";
 import { TechChipProps } from "../../../profile/domain/TypeProfile";
 import Marquee from 'react-fast-marquee';
-import Profile from "../../../profile/presentation/components/profile";
+import Profile from "../../../profile/presentation/components/profileCard";
 import { DEVICONS } from "@/src/features/utils/ConstGlobals";
 
 export default function Initial(){    
@@ -38,7 +38,7 @@ export default function Initial(){
                             <span className="text-white">,</span>
                         </span>
                     </h1>                 
-                    <p className="text-3xl text-white mt-16">
+                    <p className="text-3xl text-white mt-14">
                         Ingeniero en Sistemas | Desarrollador Full Stack
                     </p>
 

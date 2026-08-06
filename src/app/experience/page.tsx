@@ -1,9 +1,9 @@
-import MyExperience from "@/src/features/experience/presentation/components/experience";
+import ExperiencePage from "@/src/features/experience/presentation/pages/experience";
 
 export default function Experience() {
   return (
     <>
-    <MyExperience/>
+    <ExperiencePage/>
     </>
   );
 }

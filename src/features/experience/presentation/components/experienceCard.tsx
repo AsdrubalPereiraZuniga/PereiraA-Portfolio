@@ -1,37 +1,37 @@
 import { DEVICONS } from "@/src/features/utils/ConstGlobals";
 import { ExperienceCardProps } from "../../domain/entities/TypesExperience";
 import Image from "next/image";
-import TechChip from "@/src/features/profile/presentation/components/tecnologies";
+import TechChip from "@/src/features/profile/presentation/components/techChip";
 
 export default function ExperienceCard({
     imageSrc, company, dates, totalTime, isPractice, jobTitle: jobTitle,
     description, achievements, useTecnologies, tecnologies}: ExperienceCardProps) {    
     
     return(
-        <div className="flex items-stretch gap-6">
+        <div className="flex items-stretch gap-3 lg:gap-6 max-w-full overflow-hidden">
                                     
             <div className="flex flex-col items-center self-stretch">
                 <i className="bi bi-record-circle text-(--color-cuaternario) text-4xl"></i>
                 <div className="flex-1 w-0.5 bg-(--color-cuaternario) rounded-sm"></div>                                                     
             </div>
 
-            <div className="flex flex-row items-start bg-[#032336] w-full lg:w-[90%] rounded-lg gap-6 px-4 py-3">
+            <div className="flex flex-row items-start bg-[#032336] w-full lg:w-[90%] rounded-lg gap-1 lg:gap-6 px-4 py-3 max-w-full min-w-0">
                 <Image 
                     src={imageSrc}
                     width={68}
                     height={68}
-                    className="object-contain rounded-sm"        
+                    className="object-contain rounded-sm shrink-0"        
                     alt="Empresa" 
                     priority                              
                 >
                 </Image> 
 
-                <div className="flex flex-col items-start">
+                <div className="flex flex-col items-start w-full min-w-0">
                     
                     <div className="flex flex-col lg:flex-row justify-between items-start w-full">
                         
-                        <div className="flex flex-col gap-2">
-                            <h1 className="text-3xl text-white">
+                        <div className="flex flex-col gap-2 w-full min-w-0 lg:w-[150%]">
+                            <h1 className="text-3xl text-white wrap-break-word">
                                 {company}
                             </h1>
                             <h2 className="text-2xl text-(--color-cuaternario)">
@@ -39,7 +39,7 @@ export default function ExperienceCard({
                             </h2> 
                         </div>
                                                 
-                        <div className=" flex flex-col lg:items-end">
+                        <div className=" flex flex-col lg:items-end w-full">
                             <span className="text-base font-semibold text-(--color-cuaternario)">
                                 {dates}
                             </span>

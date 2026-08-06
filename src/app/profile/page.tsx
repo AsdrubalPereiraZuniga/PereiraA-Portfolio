@@ -1,9 +1,9 @@
-import About from "@/src/features/profile/presentation/components/about";
+import AboutPage from "@/src/features/profile/presentation/pages/about";
 
 export default function Profile() {
   return (
     <>
-    <About/>
+    <AboutPage/>
     </>
   );
 }

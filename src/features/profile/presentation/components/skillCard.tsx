@@ -1,6 +1,6 @@
 import { Chip } from "@heroui/react";
 import { SkillCardProps, TechChipProps } from "../../domain/TypeProfile";
-import TechChip from "./tecnologies";
+import TechChip from "./techChip";
 import { DEVICONS } from "@/src/features/utils/ConstGlobals";
 
 

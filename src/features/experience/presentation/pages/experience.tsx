@@ -1,12 +1,8 @@
 'use client';
 import { TechChipProps } from "@/src/features/profile/domain/TypeProfile";
-import TechChip from "@/src/features/profile/presentation/components/tecnologies";
-import { DEVICONS } from "@/src/features/utils/ConstGlobals";
-import { Button } from "@heroui/react";
-import Image from 'next/image';
-import ExperienceCard from "./experienceCard";
+import ExperienceCard from "../components/experienceCard";
 
-export default function MyExperience(){
+export default function ExperiencePage(){
 
     const tecnologies: TechChipProps[] = [
             {name: "React", icon: "react/react-original.svg"},
@@ -37,10 +33,10 @@ export default function MyExperience(){
     ];
         
     return(
-        <div className="min-h-screen py-10 space-y-10">
+        <div className="min-h-screen py-5 space-y-10">
             <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start px-4 gap-10 lg:px-10">
                 <div className="w-full flex flex-col gap-3 md:w-[60%] md:flex-3 text-center md:text-left">
-                    <h1 className="text-4xl md:text-5xl text-(--color-secundario) font-bold">
+                    <h1 className="text-4xl md:text-4xl text-(--color-secundario) font-bold">
                         Experiencia Profesional
                     </h1>
                     <span className="text-lg text-white font-semibold px-5">
