@@ -1,11 +1,11 @@
 'use client';
 import { Divider } from "@heroui/react";
-import Profile from "../../../profile/presentation/components/profile";
+import Profile from "../components/profileCard";
 import { EducationType, LanguagesType, SkillCardProps } from "../../domain/TypeProfile";
-import SkillCard from "./skillCard";
+import SkillCard from "../components/skillCard";
 
 
-export default function About(){
+export default function AboutPage(){
     
     const skills: SkillCardProps[] = [
         { title: "Frontend",
@@ -99,11 +99,11 @@ export default function About(){
                         </p>
                     </div>
 
-                    <div className="w-full min-h-30 rounded-sm bg-(--color-cuaternario) flex flex-col justify-center text-left leading-normal p-4 mt-15">
+                    <div className="w-full min-h-30 rounded-sm bg-(--color-terciario) flex flex-col justify-center text-left leading-normal p-4 mt-15">
                         <p className="text-xl text-white font-medium text-left">
                             “Los hombres que intentan algo y fracasan son infinitamente mejores que aquellos que intentan no hacer nada y tener éxito.”                            
                         </p>
-                        <span className="text-lg text-(--color-quinario) font-semibold mt-2">
+                        <span className="text-lg text-(--color-cuaternario) font-semibold mt-2">
                             - Lloyd Jones -
                         </span>
                     </div>
@@ -137,11 +137,11 @@ export default function About(){
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-5">
                     {languages.map((item) => {
                         return(
-                            <div key={item.name} className="w-[60%] h-auto bg-(--color-cuaternario) rounded-sm flex flex-col justify-center items-center text-center gap-2 py-2">
+                            <div key={item.name} className="w-[60%] h-auto bg-(--color-quinario) rounded-sm flex flex-col justify-center items-center text-center gap-2 py-2">
                                 <span className="text-white text-lg">
                                     {item.name}
                                 </span>
-                                <span className="text-lg text-(--color-quinario) font-extrabold">
+                                <span className="text-lg text-(--color-terceario) font-extrabold">
                                     {item.description}
                                 </span>
                             </div>

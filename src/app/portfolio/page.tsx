@@ -1,6 +1,5 @@
-import Image from "next/image";
 
-export default function Profile() {
+export default function Portfolio() {
   return (
     <div className="min-h-screen flex flex-col flex-1 items-center justify-center bg-(--color-primario) font-sans">
       <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-(--color-primario) sm:items-start">        
