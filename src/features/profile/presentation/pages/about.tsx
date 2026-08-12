@@ -141,7 +141,7 @@ export default function AboutPage(){
                                 <span className="text-white text-lg">
                                     {item.name}
                                 </span>
-                                <span className="text-lg text-(--color-terceario) font-extrabold">
+                                <span className="text-lg text-white font-extrabold">
                                     {item.description}
                                 </span>
                             </div>
