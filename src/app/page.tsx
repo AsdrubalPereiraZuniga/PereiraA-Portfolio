@@ -5,9 +5,14 @@ import Experience from "./experience/page";
 import Portfolio from "./portfolio/page";
 
 export default function Home() {
+
+  const driveDownloadCv = process.env.CV_ID;
+
   return (
     <>
-    <Initial/>
+    <Initial 
+      driveDownloadCv={driveDownloadCv}
+    />
     <AboutPage/> 
     <Experience/>
     <Portfolio/>

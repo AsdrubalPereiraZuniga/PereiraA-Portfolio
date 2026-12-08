@@ -23,13 +23,29 @@ export default function RootLayout({ children }: Readonly<{
 }>) {
   return (
     <html lang="en">
-      <body className={merriweather.className}>
-        <HeroUIProvider className="Main">
-          <NavBar/>
-            <main className="grow bg-(--color-primario)">
-              {children}
-            </main>               
-        </HeroUIProvider>                   
+      <body className={`${merriweather.className} relative min-h-screen antialiased`}>      
+        <div
+            aria-hidden="true"
+            className="pointer-events-none fixed inset-0 z-0 h-dvh w-screen overflow-hidden"                  
+          >
+          <picture>
+            <source media="(min-width: 768px)" srcSet="/bg.webp" />
+            <img
+              src="/bg-mobile.webp"
+              alt=""
+              className="h-full w-full object-cover object-center"
+            />
+          </picture>
+        </div>
+
+        <div className="relative z-10 flex min-h-screen flex-col">
+          <HeroUIProvider className="Main flex grow flex-col bg-transparent">
+            <NavBar/>
+              <main className="grow bg-transparent">
+                {children}
+              </main>               
+          </HeroUIProvider>                   
+        </div>
       </body>
     </html>
   );

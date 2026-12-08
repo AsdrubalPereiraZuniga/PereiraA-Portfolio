@@ -74,7 +74,7 @@ export default function AboutPage(){
     ];
 
     return(
-        <section className="min-h-screen py-10 space-y-10">
+        <section className="py-10 space-y-10">
             <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start px-4 gap-10 lg:px-10">
                 <div className="w-full md:w-[60%] md:flex-3 text-center md:text-left">
                     <h1 className="text-4xl md:text-5xl font-bold text-(--color-secundario) leading-normal">
@@ -108,9 +108,7 @@ export default function AboutPage(){
                         </span>
                     </div>
                 </div>
-                <div className="w-full flex-2 flex">
-                    <Profile/>
-                </div>                  
+                              
             </div>
 
             <div className="max-w-7xl mx-auto px-4 gap-10 lg:px-10">

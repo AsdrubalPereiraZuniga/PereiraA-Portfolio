@@ -1,7 +1,8 @@
 "use client";
 import { DEVICONS } from '@/src/features/utils/ConstGlobals';
 import { Button, Divider } from '@heroui/react';
-import Image from 'next/image';
+import { Image } from '@heroui/react';
+import { CldImage } from 'next-cloudinary';
 import { Project } from '../../domain/entities/TypesProject';
 
 export default function ProjectCard({ title, imgUrl, isRelevant, description, utils }: Project){       
@@ -9,18 +10,18 @@ export default function ProjectCard({ title, imgUrl, isRelevant, description, ut
     return(
         <div className="flex flex-col rounded-xl border-2 border-(--color-cuaternario) p-2 gap-1">
             <div className='h-50 rounded-xl overflow-hidden'>
-                <Image
+                <CldImage
                     src={imgUrl}
                     width={250}
                     height={250}
                     alt="Project"
-                    priority
+                    loading='eager'
                     className='w-full h-full object-cover object-top'
-                ></Image>
+                />
             </div>
             <div className='flex flex-row items-center justify-between p-0.5'>
                 <div className=" w-10 h-10 rounded-full border-2 border-(--color-cuaternario) flex items-center justify-center">
-                    <i className="bi bi-cart-check text-lg text-(--color-cuaternario)"></i>
+                    <i className="bi bi-code-slash text-lg text-(--color-cuaternario)"></i>
                 </div>
                 {isRelevant && (
                     <div className='flex items-center justify-between rounded-2xl border-2 border-(--color-secundario) w-fit h-fit gap-2 p-1'>

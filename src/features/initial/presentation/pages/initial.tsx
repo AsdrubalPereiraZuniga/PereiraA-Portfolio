@@ -5,8 +5,9 @@ import { TechChipProps } from "../../../profile/domain/TypeProfile";
 import Marquee from 'react-fast-marquee';
 import Profile from "../../../profile/presentation/components/profileCard";
 import { DEVICONS } from "@/src/features/utils/ConstGlobals";
+import { InitialProps } from "../../domain/InitialTypes";
 
-export default function Initial(){    
+export default function Initial({driveDownloadCv}: InitialProps){    
 
     const tecnologies: TechChipProps[] = [
         {name: "React", icon: "react/react-original.svg"},
@@ -28,7 +29,7 @@ export default function Initial(){
     ];
 
     return(
-        <section className="min-h-screen py-10">
+        <section className="py-10">
             <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start px-4 gap-10 lg:px-10">
                 <div className="w-full md:w-[60%] md:flex-3 text-center md:text-left">
                     <h1 className="text-4xl md:text-5xl font-bold text-white">
@@ -44,7 +45,8 @@ export default function Initial(){
 
                     <Divider
                         orientation="horizontal"
-                        className="w-full md:w-[96%] h-2 rounded-md bg-(--color-cuaternario) mt-10"
+                        className="w-full md:w-[96%] h-2 rounded-md mt-10
+                        bg-linear-to-r from-(--color-cuaternario) via-(--color-cuaternario) to-[#C66A10]"
                     >
                     </Divider>
 
@@ -90,10 +92,9 @@ export default function Initial(){
                     </div>                    
                 </div> 
                 <div className="w-full flex-2 flex">
-                    <Profile/>
+                    <Profile driveDownloadCv={driveDownloadCv} />
                 </div>                 
             </div>            
         </section>
-    );
-    
+    );    
 };
