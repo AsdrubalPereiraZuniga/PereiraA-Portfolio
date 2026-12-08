@@ -18,3 +18,7 @@ export type EducationType = {
     name: string;
     year: number;
 }
+
+export type ProfileProp = {
+    driveDownloadCv?: string;
+}

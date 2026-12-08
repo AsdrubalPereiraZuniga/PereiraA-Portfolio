@@ -6,7 +6,7 @@ import MessageCard from "./components/messageCard";
 
 export default function ContactPage(){
     return (
-        <div className="min-h-screen py-5 space-y-10">
+        <div className="py-5 space-y-10">
             <div className="max-w-7xl mx-auto flex flex-col items-center px-4 gap-6 lg:px-10">
                 <div className="w-full flex flex-row items-center justify-center gap-6 md:w-[80%] md:flex-3">
                     <Divider

@@ -46,7 +46,7 @@ export default function ExperiencePage(){
                     <div className="flex flex-col gap-8 mt-5">
 
                         <ExperienceCard 
-                            imageSrc="/dynamicAdvance.jpg"
+                            imageSrc="dynamicAdvance"
                             company={"Dynamic Advance S.A"} 
                             dates={"Feb 2026 - Jun 2026"} 
                             totalTime={"5 meses"} 
@@ -63,12 +63,12 @@ export default function ExperiencePage(){
                         />          
 
                         <ExperienceCard 
-                            imageSrc="/unaLogo.svg"
+                            imageSrc="unaLogo"
                             company={"Universidad Nacional de Costa Rica"} 
                             dates={"Ago 2023 - Nov 2025"} 
                             totalTime={"2 años y 3 meses"} 
                             isPractice={false} 
-                            jobTitle={"Estudiante Asistente Programa UNAventura"} 
+                            jobTitle={"Coordinador de Programa"} 
                             description={"Lideré el programa UNAventura Voluntariado en el Campus Coto (UNA) como estudiante asistente."} 
                             achievements={[
                                 "Coordiné la planificación, el diseño de planes de trabajo, estrategías de ejecución de proyectos de voluntariado y actividades institucionales dentro y fuera del campus. Fortaleciendo la participación estudiantil y la vinculación comunitaria",
@@ -79,7 +79,7 @@ export default function ExperiencePage(){
                         />              
 
                         <ExperienceCard 
-                            imageSrc="/epss.png"
+                            imageSrc="epss"
                             company={"Ever´s Pet Shop"} 
                             dates={"Feb 2024 - Jul 2025"} 
                             totalTime={"1 año y 5 meses"} 

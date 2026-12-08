@@ -1,26 +1,21 @@
-import { Button, Divider } from "@heroui/react";
-import Image from 'next/image';
+import { Button } from "@heroui/react";
+import { CldImage } from "next-cloudinary";
+import { ProfileProp } from "../../domain/TypeProfile";
 
-export default function Profile(){
-
+export default function Profile({ driveDownloadCv }: ProfileProp){    
+    
     return(
-        <div className="w-full flex flex-col items-center gap-4 justify-center border-2 border-solid rounded-2xl border-(--color-cuaternario)">            
-            <span className="w-auto text-3xl font-bold mt-5 text-(--color-secundario)">
-                Perfil
-            </span>
-            <Divider 
-                orientation="horizontal"
-                className="w-full md:w-[60%] h-1 rounded-md bg-(--color-cuaternario)">
-            </Divider>  
-
-            <Image 
-                src={"https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"}
-                width={450}
-                height={450}
+        <div className="w-full flex flex-col items-center gap-4 justify-center border-2 border-solid rounded-2xl border-(--color-cuaternario)">                            
+            <CldImage             
+                src={"me"}
+                width={390}
+                height={390}
                 alt="Profile"
-                priority
-            >
-            </Image>   
+                crop="fill"
+                loading="eager"
+                gravity="auto"
+                className="rounded-2xl mt-3"            
+            />   
             
             <a 
                 href="mailto:asdrubalperezu75a.z@gmail.com"
@@ -62,8 +57,12 @@ export default function Profile(){
                     Linkedin
                 </Button>
             </div>  
-            <Button className="text-white flex gap-2 bg-(--color-secundario) hover:bg-(--color-cuaternario) mb-1 rounded-sm"
-                startContent={<i className="bi bi-file-earmark-arrow-down text-xl"></i>}>
+            <Button 
+                as="a"
+                className="text-white flex gap-2 bg-(--color-secundario) hover:bg-(--color-cuaternario) mb-1 rounded-sm"
+                startContent={<i className="bi bi-file-earmark-arrow-down text-xl"></i>}
+                href={`https://drive.google.com/uc?export=download&id=${driveDownloadCv}`}
+                >
                 Descargar CV
             </Button>             
         </div>

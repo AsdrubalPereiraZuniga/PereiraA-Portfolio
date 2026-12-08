@@ -9,33 +9,33 @@ export default function PortfolioPage(){
 
     const projects: Project [] = [
         {
-            title: "ClipAppReact", imgUrl: "/clickApp.png", isRelevant: true, description: "Plataforma interna para la gestión y monitoreo de procesos empresariales. Incluye dashboards, autenticación, roles y administración de usuarios.",
+            title: "ClipAppReact", imgUrl: "clickApp", isRelevant: true, description: "Plataforma interna para la gestión y monitoreo de procesos empresariales. Incluye dashboards, autenticación, roles y administración de usuarios.",
             utils: ["react/react-original.svg", "nextjs/nextjs-original.svg", "nodejs/nodejs-original.svg",
                 "dotnetcore/dotnetcore-plain.svg", "typescript/typescript-original.svg", "github/github-original.svg",
                 "vercel/vercel-original.svg", "microsoftsqlserver/microsoftsqlserver-plain.svg", "jira/jira-original.svg"
             ]
         },
         {
-            title: "PereiraA_Portfolio", imgUrl: "/portfolio.png", isRelevant: true, description: "Plataforma Software as a Service Multi-tenant / CMS (Content Management System). Generador de portafolios dinámicos: gestiona toda tú información profesional / personal estilo portafolio.",
+            title: "PereiraA_Portfolio", imgUrl: "portfolio", isRelevant: true, description: "Plataforma Software as a Service Multi-tenant / CMS (Content Management System). Generador de portafolios dinámicos: gestiona toda tú información profesional / personal estilo portafolio.",
             utils: ["react/react-original.svg", "nextjs/nextjs-original.svg", "nodejs/nodejs-original.svg",
                 "dotnetcore/dotnetcore-plain.svg", "typescript/typescript-original.svg", "github/github-original.svg",
                 "vercel/vercel-original.svg", "microsoftsqlserver/microsoftsqlserver-plain.svg", "jira/jira-original.svg"
             ]
         },
         {
-            title: "Asistente Logístico Colab", imgUrl: "/asistLog.png", isRelevant: true, description: "Sistema inteligente de logística que optimiza vehículos y rutas mediante tres técnicas de IA: 1)  Lógica y razonamiento 2) Algoritmos de búsqueda y optimización 3) Aprendizaje automático",
+            title: "Asistente Logístico Colab", imgUrl: "asistLog", isRelevant: true, description: "Sistema inteligente de logística que optimiza vehículos y rutas mediante tres técnicas de IA: 1)  Lógica y razonamiento 2) Algoritmos de búsqueda y optimización 3) Aprendizaje automático",
             utils: ["googlecolab/googlecolab-original.svg", "python/python-original.svg", "html5/html5-original.svg", "css3/css3-original.svg",
                 "prolog/prolog-original.svg", "github/github-original.svg"
             ]
         },
         {
-            title: "ConstruPro App", imgUrl: "/epss.png", isRelevant: true, description: "Aplicación móvil administrativa para gestión de jornadas laborales. Gestión de empleados, proyectos, tareas, jornadas laborales y panel administrativo",
+            title: "ConstruPro App", imgUrl: "construpro", isRelevant: true, description: "Aplicación móvil administrativa para gestión de jornadas laborales. Gestión de empleados, proyectos, tareas, jornadas laborales y panel administrativo",
             utils: ["flutter/flutter-original.svg", "dart/dart-original.svg", "supabase/supabase-original.svg",
                 "postgresql/postgresql-original.svg", "github/github-original.svg",                
             ]
         },
         {
-            title: "Ever´s Pet Shop Web Page", imgUrl: "/epss.png", isRelevant: true, description: "Aplicación web administrativa para tienda de estética canina. Catálogo de productos, carrito de compras, agenda de citas y panel de administración",
+            title: "Ever´s Pet Shop Web Page", imgUrl: "epss", isRelevant: true, description: "Aplicación web administrativa para tienda de estética canina. Catálogo de productos, carrito de compras, agenda de citas y panel de administración",
             utils: ["react/react-original.svg", "nextjs/nextjs-original.svg", "nodejs/nodejs-original.svg",
                 "dotnetcore/dotnetcore-plain.svg", "typescript/typescript-original.svg", "github/github-original.svg",
                 "vercel/vercel-original.svg", "microsoftsqlserver/microsoftsqlserver-plain.svg", "jira/jira-original.svg"

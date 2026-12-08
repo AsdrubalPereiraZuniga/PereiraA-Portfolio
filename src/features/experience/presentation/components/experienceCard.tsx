@@ -2,6 +2,7 @@ import { DEVICONS } from "@/src/features/utils/ConstGlobals";
 import { ExperienceCardProps } from "../../domain/entities/TypesExperience";
 import Image from "next/image";
 import TechChip from "@/src/features/profile/presentation/components/techChip";
+import { CldImage } from "next-cloudinary";
 
 export default function ExperienceCard({
     imageSrc, company, dates, totalTime, isPractice, jobTitle: jobTitle,
@@ -16,15 +17,14 @@ export default function ExperienceCard({
             </div>
 
             <div className="flex flex-row items-start bg-[#032336] w-full lg:w-[90%] rounded-lg gap-1 lg:gap-6 px-4 py-3 max-w-full min-w-0">
-                <Image 
+                <CldImage 
                     src={imageSrc}
                     width={68}
                     height={68}
                     className="object-contain rounded-sm shrink-0"        
                     alt="Empresa" 
-                    priority                              
-                >
-                </Image> 
+                    loading="eager"
+                /> 
 
                 <div className="flex flex-col items-start w-full min-w-0">
                     
