@@ -28,4 +28,6 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: build
+        env:
+            NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME: ${{ vars.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME }}
         run: pnpm build        
